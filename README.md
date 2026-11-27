@@ -2,7 +2,7 @@
 
 I'm a Senior Software Engineer living in Vietnam 🇻🇳
 
-- 🔭 I’m currently a Engineering Lead & Software Engineer at Enouvo IT Solution
+- 🔭 I’m currently an Engineering Lead & Software Engineer.
 - 📫 Contact me:
     <p>
     <a href="mailto:hoangtran2198.work@gmail.com">
